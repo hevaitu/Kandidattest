@@ -1,0 +1,208 @@
+.q9-slide {
+  background: #9dbcca;
+}
+
+.q9-title {
+  position: absolute;
+  width: 195px;
+  height: 47px;
+  left: 160px;
+  top: 2px;
+  margin: 0;
+  font-weight: 600;
+  font-size: 35px;
+  line-height: 47px;
+  color: #000000;
+}
+
+.q9-prompt {
+  position: absolute;
+  width: 287px;
+  height: 20px;
+  left: 114px;
+  top: 48px;
+  margin: 0;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  text-align: center;
+  color: #000000;
+}
+
+.q9-card {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: #e2dec2;
+  box-shadow: 0 4px 4px rgb(0 0 0 / 25%);
+  cursor: pointer;
+}
+
+.q9-card--a {
+  width: 137px;
+  height: 88px;
+  left: 26px;
+  top: 92px;
+}
+
+.q9-card--b {
+  width: 137px;
+  height: 88px;
+  left: 188px;
+  top: 92px;
+}
+
+.q9-card--c {
+  width: 137px;
+  height: 88px;
+  left: 350px;
+  top: 92px;
+}
+
+.q9-card--d {
+  width: 137px;
+  height: 88px;
+  left: 26px;
+  top: 197px;
+}
+
+.q9-card--e {
+  width: 137px;
+  height: 88px;
+  left: 188px;
+  top: 197px;
+}
+
+.q9-card--f {
+  width: 137px;
+  height: 88px;
+  left: 350px;
+  top: 197px;
+}
+
+.q9-card-label {
+  position: absolute;
+  left: 9px;
+  top: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 20px;
+  color: #000000;
+}
+
+.q9-food-image {
+  position: absolute;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.q9-food-image--a-left {
+  width: 61px;
+  height: 61px;
+  left: 26px;
+  top: 20px;
+}
+
+.q9-food-image--a-right {
+  width: 54px;
+  height: 47px;
+  left: 75px;
+  top: 11px;
+}
+
+.q9-food-image--b-left {
+  width: 74px;
+  height: 48px;
+  left: 16px;
+  top: 34px;
+}
+
+.q9-food-image--b-right {
+  width: 30px;
+  height: 68px;
+  left: 91px;
+  top: 7px;
+}
+
+.q9-food-image--c-left {
+  width: 39px;
+  height: 36px;
+  left: 16px;
+  top: 39px;
+}
+
+.q9-food-image--c-right {
+  width: 78px;
+  height: 37px;
+  left: 54px;
+  top: 15px;
+}
+
+.q9-food-image--d-left {
+  width: 58px;
+  height: 67px;
+  left: 29px;
+  top: 12px;
+}
+
+.q9-food-image--d-right {
+  width: 53px;
+  height: 43px;
+  left: 76px;
+  top: 12px;
+}
+
+.q9-food-image--e-left {
+  width: 35px;
+  height: 54px;
+  left: 41px;
+  top: 23px;
+}
+
+.q9-food-image--e-right {
+  width: 36px;
+  height: 77px;
+  left: 80px;
+  top: 2px;
+  transform: rotate(10.52deg);
+}
+
+.q9-food-image--f {
+  width: 103px;
+  height: 58px;
+  left: 25px;
+  top: 18px;
+}
+
+.q9-card:hover,
+.q9-card.is-selected {
+  background: #d4cfad;
+}
+
+.q9-card:focus-visible {
+  outline: 3px solid #000000;
+  outline-offset: 3px;
+}
+
+.q9-progress-strip {
+  position: absolute;
+  width: 341px;
+  height: 7px;
+  left: 95px;
+  top: 300px;
+  display: flex;
+  gap: 4px;
+}
+
+.q9-progress-segment {
+  display: block;
+  width: 19px;
+  height: 7px;
+  background: #d9d9d9;
+  border-radius: 999px;
+}
+
+.q9-progress-segment.is-active {
+  background: var(--mint);
+}
