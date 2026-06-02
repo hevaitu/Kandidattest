@@ -152,6 +152,23 @@
   top: 243px;
 }
 
+.q17-option--blue-heart,
+.q17-option--green-heart,
+.q17-option--red-heart {
+  background: transparent;
+  box-shadow: none;
+}
+
+.q17-option--blue-heart:hover,
+.q17-option--blue-heart.is-selected,
+.q17-option--green-heart:hover,
+.q17-option--green-heart.is-selected,
+.q17-option--red-heart:hover,
+.q17-option--red-heart.is-selected {
+  background: transparent;
+  box-shadow: none;
+}
+
 .q17-option--no-time {
   width: 148px;
   height: 31px;
